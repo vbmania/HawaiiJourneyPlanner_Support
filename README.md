@@ -11,10 +11,11 @@
   - 오류 메시지 원문
   - 결제/개인정보는 보내지 말아 주세요.
 
-## 빠른 링크
-- [FAQ](FAQ.md)
-- [개인정보 처리방침](privacy-policy.md)
-- [릴리스 노트](release-notes.md)
+## 언어별 빠른 링크
+- 한국어: [README.ko](README.ko.md) · [FAQ](FAQ.ko.md) · [개인정보 처리방침](privacy-policy.ko.md)
+- English: [README.en](README.en.md) · [FAQ](FAQ.en.md) · [Privacy Policy](privacy-policy.en.md)
+- 日本語: [README.ja](README.ja.md) · [FAQ](FAQ.ja.md) · [プライバシーポリシー](privacy-policy.ja.md)
+- 릴리스 노트(ko/en/ja): [release-notes.md](release-notes.md)
 
 ## 백업/복원
 - 설정 > 백업/복원에서 여행 데이터를 JSON으로 내보낼 수 있습니다.
